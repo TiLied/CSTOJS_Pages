@@ -6,7 +6,7 @@ cstojs-cli configure -h
 
 ```bash
 Description:
-  Configure the project file without editing the xml by hand.
+  Configure the --project file without editing the xml by hand.
 
 Usage:
   cstojs-cli configure [command] [options]

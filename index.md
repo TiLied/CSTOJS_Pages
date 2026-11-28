@@ -176,16 +176,16 @@ See the [tutorial](./tutorials/simple-module.md) for an example.
 
 > [!WARNING]
 > Because translation is happening as-is, there are many (BIG!) limitations.
-> 
+>
 > For example, namespaces are ignored, if you have 2 identical classes but in different namespaces, both will be translated with the same name!
-> 
+>
 > Structs/Interfaces and many more are completely ignored.
-> 
+>
 > The output is not tied to the ECMA standard, meaning if you use a static constructor in cs it will be translated as a static constructor even though it is ECMA 13th.
-> 
-> While the library provides a webapi by default, it is NOT a framework and never plans to be, it is just C# to JS translation. You are free to build on top of it if you want.
+>
+> While the library provides a webapi by default, I do not consider it as a framework, it is just C# to JS translation. You are free to build on top of it if you want.
 
-With all the notes/warnings above, what the library is useful for, honestly I find it useful for model/DTO translation as-is. See the [model example](./tutorials/model.md).
+With all the notes/warnings above, what this library is useful for, I find it useful for is model/DTO translation as is. See the [model example](./tutorials/model.md).
 
 ## Quick start for the CLI
 

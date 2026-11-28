@@ -55,7 +55,7 @@ Commands:
   translate       Translate specified files in the --project file.
   watch           Watches specified files in the --project file with an interval and translates them. 
                   Note: The --project file is not being monitored, so any changes to it require the command to be restarted.
-  configure       Configure the project file without editing the xml by hand.
+  configure       Configure the --project file without editing the xml by hand.
 ```
 
 Visit separate pages for examples and explanations of what subcommands do.
