@@ -13,7 +13,8 @@
       "disableDefaultFilter": false,
       "noRestore": false,
       "allowCompilationErrors": false,
-	  "enumSortOrder": "declaringOrder"
+	  "enumSortOrder": "declaringOrder",
+	  "memberLayout": "separatePages"
     }
   ],
   "build": {
