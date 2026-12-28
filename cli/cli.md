@@ -2,8 +2,8 @@
 
 ---
 
-Console frontend for the library.
-Available as a [dotnet tool](https://www.nuget.org/packages/TiLied.CSTOJS_CLI/) or as a [standalone](https://github.com/TiLied/CSTOJS_CLI/releases).
+Console frontend for the CSharpToJavaScript library.
+Available as a [dotnet tool](https://www.nuget.org/packages/TiLied.CSTOJS_CLI/) or as a [standalone binary](https://github.com/TiLied/CSTOJS_CLI/releases).
 
 ## Quick start
 

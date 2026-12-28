@@ -113,3 +113,31 @@ class User {
 }
 ```
 
+## As of CSharpToJavaScript 0.2.7
+
+[ValueAttribute](xref:CSharpToJavaScript.Utils.ValueAttribute) is supported on declarations, with it, you can change an identifier.
+For example:
+```csharp
+using CSharpToJavaScript.Utils;
+public partial class User
+{
+	[Ignore]
+	private int _ID = 0;
+	[Value("firstName")]
+	public string FirstName { get; set; } = string.Empty;
+	[Value("lastName")]
+	public string LastName { get; set; } = string.Empty;
+	
+	public User(){}
+}
+```
+```javascript
+class User {
+     #_firstName_ = String.raw``;
+     #_lastName_ = String.raw``;
+    constructor() {
+        Object.defineProperty(this, 'lastName', { enumerable: true, get: function() { return this.#_lastName_; }, set: function (value) { this.#_lastName_ = value; } });
+        Object.defineProperty(this, 'firstName', { enumerable: true, get: function() { return this.#_firstName_; }, set: function (value) { this.#_firstName_ = value; } });
+    }
+}
+```

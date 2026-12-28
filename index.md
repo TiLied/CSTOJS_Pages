@@ -169,7 +169,7 @@ For a slightly more complex example using the node api visit [tutorial](./tutori
 
 ### Automatic modules by default.
 
-Can be disabled, see [EnableModules](xref:CSharpToJavaScript.CSTOJSOptions#CSharpToJavaScript_CSTOJSOptions_EnableModules).
+Can be disabled, see [EnableModules](xref:CSharpToJavaScript.CSTOJSOptions.EnableModules).
 See the [tutorial](./tutorials/simple-module.md) for an example.
 
 ---
@@ -187,7 +187,7 @@ See the [tutorial](./tutorials/simple-module.md) for an example.
 
 With all the notes/warnings above, what this library is useful for, I find it useful for is model/DTO translation as is. See the [model example](./tutorials/model.md).
 
-## Quick start for the CLI
+## Quick start with the CLI
 
 ---
 
