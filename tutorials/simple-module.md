@@ -6,7 +6,7 @@
 
 ---
 
-There is an option [EnableModules](xref:CSharpToJavaScript.CSTOJSOptions#CSharpToJavaScript_CSTOJSOptions_EnableModules).
+There is an option [EnableModules](xref:CSharpToJavaScript.CSTOJSOptions.EnableModules).
 By default, if more than 2 files are supplied, it is enabled.
 
 Program.cs:
